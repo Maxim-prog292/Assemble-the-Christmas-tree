@@ -1,0 +1,2 @@
+/* Local Blender-render derivatives; source canvases and state scale retained. */
+window.RMIVelvetModels={"U01":{"id":"U01","size":[512,512],"bounds":[39,47,473,462],"states":{"idle":"assets/velvet/models/ui/U01_trophy.webp"},"pivot":[0.5,0.5],"align":"center"},"U02":{"id":"U02","size":[512,512],"bounds":[133,42,379,470],"states":{"idle":"assets/velvet/models/ui/U02_hourglass.webp"},"pivot":[0.5,0.5],"align":"center"},"U03":{"id":"U03","size":[512,512],"bounds":[146,44,366,469],"states":{"idle":"assets/velvet/models/ui/U03_moon.webp"},"pivot":[0.5,0.5],"align":"center"}};

@@ -1,0 +1,25 @@
+{
+  "generator": "built-in image_gen",
+  "background_id": "tree",
+  "name": "Собери Елочку · Праздничная поляна",
+  "master": "Фоны_исходники/tree.png",
+  "source_size": [
+    1672,
+    941
+  ],
+  "source_sha256": "b94491597b44ad1f0715b9e6f2258cda0777f23363bb575817b0d95e081967e7",
+  "files": [
+    {
+      "file": "theme.webp",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 109088,
+      "sha256": "09d7c1f308f6a2ca4a2a17ad0760c3f754adbb01084caa883def6a3bc8e97724",
+      "source_sha256": "b94491597b44ad1f0715b9e6f2258cda0777f23363bb575817b0d95e081967e7",
+      "source_master": "Фоны_исходники/tree.png",
+      "prompt_ref": "Background_генерация.json#tree"
+    }
+  ]
+}

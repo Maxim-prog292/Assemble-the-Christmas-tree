@@ -1,0 +1,740 @@
+{
+  "collection": "RMI_Velvet_Interactive_Complete v02",
+  "projection": [
+    0,
+    0,
+    500,
+    650
+  ],
+  "assets": [
+    {
+      "id": "A03",
+      "state": "trunk",
+      "file": "A03_trunk.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A03/PNG/A03_trunk.png",
+      "source_sha256": "31f79e23f536c5c5cde697101eae476efaad8c72406fca0ccc2f1687a7f97668",
+      "master_size": [
+        1575,
+        2048
+      ],
+      "size": [
+        787,
+        1024
+      ],
+      "alpha_bounds": [
+        307,
+        771,
+        462,
+        911
+      ],
+      "bytes": 10376,
+      "sha256": "2e6882d0088691bec7a593e8026a2080e47484015389ad7315e1e0540645453e",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "A03",
+      "state": "lower",
+      "file": "A03_lower.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A03/PNG/A03_lower.png",
+      "source_sha256": "8ae99c81f312d9cb91981beb4432e021a2efa781e54d969c3592034613d45c8f",
+      "master_size": [
+        1575,
+        2048
+      ],
+      "size": [
+        787,
+        1024
+      ],
+      "alpha_bounds": [
+        57,
+        458,
+        729,
+        875
+      ],
+      "bytes": 73070,
+      "sha256": "0fb12730aef4a11d12fc5e5f2db7019738c285ad1a7081532b388ab941eaad96",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "A03",
+      "state": "middle",
+      "file": "A03_middle.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A03/PNG/A03_middle.png",
+      "source_sha256": "3d5cdde3ed9c4d7ece3d086ae9406041d9783c61cb88e77a6dd651236b8bb448",
+      "master_size": [
+        1575,
+        2048
+      ],
+      "size": [
+        787,
+        1024
+      ],
+      "alpha_bounds": [
+        130,
+        283,
+        653,
+        659
+      ],
+      "bytes": 53686,
+      "sha256": "2cf20850b35b918efe7d9e5ca8e346f85adb8806dc0b20797b18ed577b5e853d",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "A03",
+      "state": "upper",
+      "file": "A03_upper.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A03/PNG/A03_upper.png",
+      "source_sha256": "791226c6307ea0db89b8a198e05651eefc3b964506a7e1f1b555c6bea3044b21",
+      "master_size": [
+        1575,
+        2048
+      ],
+      "size": [
+        787,
+        1024
+      ],
+      "alpha_bounds": [
+        206,
+        208,
+        572,
+        452
+      ],
+      "bytes": 30958,
+      "sha256": "f8944eb49abc92d769c401b64d81c4cebcd751a006b4a06a41c1e6f57fe87131",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "A03",
+      "state": "tip",
+      "file": "A03_tip.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A03/PNG/A03_tip.png",
+      "source_sha256": "b2b5aadb9e96618ecf6ed68c5f34d969b3e9946beb6bc2c04c0292b746852f85",
+      "master_size": [
+        1575,
+        2048
+      ],
+      "size": [
+        787,
+        1024
+      ],
+      "alpha_bounds": [
+        299,
+        121,
+        475,
+        238
+      ],
+      "bytes": 10392,
+      "sha256": "1cfcfc65bdcb2351833db057e0679724a88d6f7cb6c1eae4adf697eff149413d",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "A03",
+      "state": "assembled",
+      "file": "A03_assembled.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A03/PNG/A03_assembled.png",
+      "source_sha256": "be9075d94417b2ec8ebbceb1d9235f140ad60545de5ec41d11c2a660e14ba115",
+      "master_size": [
+        1575,
+        2048
+      ],
+      "size": [
+        787,
+        1024
+      ],
+      "alpha_bounds": [
+        57,
+        121,
+        729,
+        911
+      ],
+      "bytes": 116542,
+      "sha256": "a3de4b8c8538daa51e458ac0e613cb5361a12e8f4f6ed9fea7f2f8b6929113e7",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "R08",
+      "state": "floral",
+      "file": "R08_floral.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/R08/Runtime_512/01_Floral_Christmas_Ball.png",
+      "source_sha256": "2a49aebb8654f1fcc0229e8c87198bdb679d0e938630e6e27f33ba5b85e0e340",
+      "master_size": [
+        384,
+        512
+      ],
+      "size": [
+        384,
+        512
+      ],
+      "alpha_bounds": [
+        12,
+        54,
+        372,
+        496
+      ],
+      "bytes": 28090,
+      "sha256": "146e954b79fb24716fe55f8bdac16f3460322187355575f0ec3add387871d08a",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "R08",
+      "state": "striped",
+      "file": "R08_striped.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/R08/Runtime_512/30_main.png",
+      "source_sha256": "b0fc5789046a0717a451356f502de9d21d09b4ffc9ae43bbc6c2d315933abc98",
+      "master_size": [
+        427,
+        512
+      ],
+      "size": [
+        427,
+        512
+      ],
+      "alpha_bounds": [
+        49,
+        40,
+        378,
+        440
+      ],
+      "bytes": 34286,
+      "sha256": "052a384bae6e75c9cd55c21f66a9034b4c3013eb24a21e07ea131ff1334d25eb",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "N06",
+      "state": "idle",
+      "file": "N06_idle.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N06/PNG/N06_idle.png",
+      "source_sha256": "0a2376a58b8b6fc8874bec055eb1f64218b68e78dfc8181513c594fe4a447df0",
+      "master_size": [
+        862,
+        2048
+      ],
+      "size": [
+        215,
+        512
+      ],
+      "alpha_bounds": [
+        58,
+        37,
+        157,
+        466
+      ],
+      "bytes": 16280,
+      "sha256": "46cd21e425d78d88e75eae79d241d56726dff854c1450b44ca6be56cf06925e1",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "N07",
+      "state": "idle",
+      "file": "N07_idle.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N07/PNG/N07_idle.png",
+      "source_sha256": "85b79a792e6ecf2c33cb51545d69771232f2d77ee23db30eb5914852b541a504",
+      "master_size": [
+        2048,
+        1536
+      ],
+      "size": [
+        512,
+        384
+      ],
+      "alpha_bounds": [
+        101,
+        27,
+        413,
+        323
+      ],
+      "bytes": 19546,
+      "sha256": "ce70ec332cafe86962d713070a3f3da4d96f05eda428fb329d36fcaecbe54a04",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "N08",
+      "state": "idle",
+      "file": "N08_idle.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N08/PNG/N08_idle.png",
+      "source_sha256": "53504ae0bef5dc5020facce731b75fdc75298a1649e3fe3f9fbcb849a9d602d7",
+      "master_size": [
+        1707,
+        2048
+      ],
+      "size": [
+        427,
+        512
+      ],
+      "alpha_bounds": [
+        64,
+        37,
+        363,
+        465
+      ],
+      "bytes": 40634,
+      "sha256": "54dddd238701d6b12c76547fe92dee174e2ec735f8dad9a1e6bc0547856e4ed9",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "N09",
+      "state": "idle",
+      "file": "N09_idle.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N09/PNG/N09_idle.png",
+      "source_sha256": "a8639242d669a554aff4d094308c3fbf30e28fa0ed4f350c13ef4224fdb17ce4",
+      "master_size": [
+        1240,
+        2048
+      ],
+      "size": [
+        310,
+        512
+      ],
+      "alpha_bounds": [
+        28,
+        37,
+        282,
+        470
+      ],
+      "bytes": 33298,
+      "sha256": "19448d3f05e2e968ba420b45551b116af6edd11e355bf002fa3f0dbe934f1d40",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "N10",
+      "state": "idle",
+      "file": "N10_idle.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N10/PNG/N10_idle.png",
+      "source_sha256": "f633f0c48798830ca926bbe58d056aceceed5297b5e7e62963b014189b030df0",
+      "master_size": [
+        1284,
+        2048
+      ],
+      "size": [
+        321,
+        512
+      ],
+      "alpha_bounds": [
+        65,
+        38,
+        256,
+        464
+      ],
+      "bytes": 29300,
+      "sha256": "df530fdfbedfc62e5b6e95dbe48b0b86b72cef0b40adfd178e1f7413ac47dab8",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "N11",
+      "state": "idle",
+      "file": "N11_idle.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N11/PNG/N11_idle.png",
+      "source_sha256": "b37f1be2a31280a7c46b3ddbeab45c69f3327db2cc2023cb50e37c5f628dac97",
+      "master_size": [
+        1738,
+        2048
+      ],
+      "size": [
+        434,
+        512
+      ],
+      "alpha_bounds": [
+        56,
+        38,
+        377,
+        469
+      ],
+      "bytes": 47820,
+      "sha256": "f7d4cc18ac20d51647293d9a23b8443b9c06283d90ab29a9c186b30fb7638fe0",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "A04",
+      "state": "topper",
+      "file": "A04_topper.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A04/PNG/A04_topper.png",
+      "source_sha256": "f01e2557fc34350d29ef0797492d6e0efc790a8cb619ccf832e32ef07c807d7f",
+      "master_size": [
+        2048,
+        2048
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "alpha_bounds": [
+        61,
+        43,
+        452,
+        476
+      ],
+      "bytes": 50832,
+      "sha256": "93bacf99dde1c1e6c2faf2b997e98cf78d2935f138df0a8190f53f10bd5a00f7",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "A05",
+      "state": "wire",
+      "file": "A05_wire.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A05/PNG/A05_wire.png",
+      "source_sha256": "e5781c6dd1ef3248198aa23fcaeb4af46ef450818791a434cb5f99cd0c192cef",
+      "master_size": [
+        1575,
+        2048
+      ],
+      "size": [
+        787,
+        1024
+      ],
+      "alpha_bounds": [
+        109,
+        229,
+        679,
+        727
+      ],
+      "bytes": 37964,
+      "sha256": "48890be34b1942660318f98ec45456dca4605f76e48a04554d0157abda382338",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "A05",
+      "state": "bulbs",
+      "file": "A05_bulbs.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A05/PNG/A05_bulbs.png",
+      "source_sha256": "20a3f0b73afcab1c412dd0923e993bbd9cda91a9db76a6928cbb7819febcf861",
+      "master_size": [
+        1575,
+        2048
+      ],
+      "size": [
+        787,
+        1024
+      ],
+      "alpha_bounds": [
+        147,
+        248,
+        640,
+        761
+      ],
+      "bytes": 35774,
+      "sha256": "f408e50688d4e8a15544a09ca83178d956086f630848b898c4e31cd2e6eae730",
+      "common_canvas_preserved": true
+    },
+    {
+      "id": "A05",
+      "state": "light",
+      "file": "A05_light.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A05/PNG/A05_light.png",
+      "source_sha256": "39f6030fff25ad192e2b3ced09efe42cfb82c1cfdb4896e185b32a8480f7be16",
+      "master_size": [
+        1575,
+        2048
+      ],
+      "size": [
+        787,
+        1024
+      ],
+      "alpha_bounds": [
+        113,
+        215,
+        674,
+        794
+      ],
+      "bytes": 26564,
+      "sha256": "2d4b8c8ad1c29b4f2ed5caf22ccbf89fdd82cb9c30e101b4b0f1ee6fa17fff22",
+      "common_canvas_preserved": true
+    }
+  ],
+  "layout": {
+    "assembly": {
+      "trunk": {
+        "file": "A03_trunk.webp",
+        "box": [
+          196.1905,
+          490.3564,
+          95.873,
+          86.3281
+        ]
+      },
+      "lower": {
+        "file": "A03_lower.webp",
+        "box": [
+          37.4603,
+          291.6748,
+          424.4444,
+          262.793
+        ]
+      },
+      "middle": {
+        "file": "A03_middle.webp",
+        "box": [
+          83.4921,
+          180.5908,
+          329.8413,
+          236.7676
+        ]
+      },
+      "upper": {
+        "file": "A03_upper.webp",
+        "box": [
+          131.746,
+          133.3008,
+          230.7937,
+          152.9785
+        ]
+      },
+      "tip": {
+        "file": "A03_tip.webp",
+        "box": [
+          190.4762,
+          77.124,
+          109.8413,
+          72.3633
+        ]
+      }
+    },
+    "toys": {
+      "toy-red-ball": {
+        "file": "R08_floral.webp",
+        "size": [
+          384,
+          512
+        ],
+        "box": [
+          12,
+          54,
+          372,
+          496
+        ]
+      },
+      "toy-blue-ball": {
+        "file": "R08_striped.webp",
+        "size": [
+          427,
+          512
+        ],
+        "box": [
+          49,
+          40,
+          378,
+          440
+        ]
+      },
+      "toy-icicle": {
+        "file": "N06_idle.webp",
+        "size": [
+          215,
+          512
+        ],
+        "box": [
+          58,
+          37,
+          157,
+          466
+        ]
+      },
+      "toy-bird": {
+        "file": "N07_idle.webp",
+        "size": [
+          512,
+          384
+        ],
+        "box": [
+          101,
+          27,
+          413,
+          323
+        ]
+      },
+      "toy-house": {
+        "file": "N08_idle.webp",
+        "size": [
+          427,
+          512
+        ],
+        "box": [
+          64,
+          37,
+          363,
+          465
+        ]
+      },
+      "toy-cosmonaut": {
+        "file": "N09_idle.webp",
+        "size": [
+          310,
+          512
+        ],
+        "box": [
+          28,
+          37,
+          282,
+          470
+        ]
+      },
+      "toy-cone": {
+        "file": "N10_idle.webp",
+        "size": [
+          321,
+          512
+        ],
+        "box": [
+          65,
+          38,
+          256,
+          464
+        ]
+      },
+      "toy-bell": {
+        "file": "N11_idle.webp",
+        "size": [
+          434,
+          512
+        ],
+        "box": [
+          56,
+          38,
+          377,
+          469
+        ]
+      }
+    },
+    "star": {
+      "file": "A04_topper.webp",
+      "box": [
+        202.5,
+        12.1098,
+        84,
+        84
+      ],
+      "socket_attachment": [
+        35.0,
+        62.42229767143726
+      ],
+      "tree_tip": [
+        244.5,
+        78.71659398078918
+      ],
+      "source_world_tip": [
+        250.0,
+        78.71659398078918
+      ],
+      "insertion_depth": 8.3
+    },
+    "garlands": [
+      {
+        "id": "garland-1",
+        "box": [
+          181.381,
+          134.9961,
+          137.5556,
+          68.9727
+        ],
+        "anchors": [
+          [
+            216.01498126983643,
+            174.2403358221054
+          ],
+          [
+            250.0,
+            177.0928680896759
+          ],
+          [
+            283.9850187301636,
+            174.2403358221054
+          ]
+        ]
+      },
+      {
+        "id": "garland-2",
+        "box": [
+          140.4286,
+          213.0723,
+          218.5079,
+          75.0029
+        ],
+        "anchors": [
+          [
+            182.93321132659912,
+            254.8863708972931
+          ],
+          [
+            227.6443988084793,
+            261.1076086759567
+          ],
+          [
+            272.3555862903595,
+            261.1076086759567
+          ],
+          [
+            317.0667886734009,
+            254.8863708972931
+          ]
+        ]
+      },
+      {
+        "id": "garland-3",
+        "box": [
+          98.2063,
+          300.6699,
+          302.9524,
+          82.6201
+        ],
+        "anchors": [
+          [
+            145.70903778076172,
+            344.912226498127
+          ],
+          [
+            197.85451889038086,
+            353.59974801540375
+          ],
+          [
+            250.0,
+            356.03714883327484
+          ],
+          [
+            302.14548110961914,
+            353.59974801540375
+          ],
+          [
+            354.2909622192383,
+            344.912226498127
+          ]
+        ]
+      },
+      {
+        "id": "garland-4",
+        "box": [
+          58.8413,
+          404.7715,
+          382.3175,
+          88.6504
+        ],
+        "anchors": [
+          [
+            108.54022949934006,
+            450.3517597913742
+          ],
+          [
+            165.12413322925568,
+            461.0865980386734
+          ],
+          [
+            221.7080444097519,
+            466.3975104689598
+          ],
+          [
+            278.2919704914093,
+            466.3975104689598
+          ],
+          [
+            334.87585186958313,
+            461.0865980386734
+          ],
+          [
+            391.45976305007935,
+            450.3517597913742
+          ]
+        ]
+      }
+    ]
+  },
+  "note": "A03/A05 shared full canvas preserved; SVG viewBoxes provide isolated tray views. Sprite projection changes only; Game state and pointer handlers unchanged.",
+  "layout_revision": "v04: optical apex x244.5; socket inserted by8.3 SVG units, native emission only, fitted foreground snow"
+}
